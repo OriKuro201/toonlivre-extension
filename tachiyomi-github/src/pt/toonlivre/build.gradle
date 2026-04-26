@@ -1,0 +1,9 @@
+ext {
+    extName = 'ToonLivre'
+    pkgNameSuffix = 'pt.toonlivre'
+    extClass = '.ToonLivre'
+    extVersionCode = 1
+    isNsfw = false
+}
+
+apply from: "$rootDir/common.gradle"
